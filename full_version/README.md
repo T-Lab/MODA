@@ -1,5 +1,3 @@
 # MODA online full version
 
-This directory is reserved for a version of the MODA manuscript that includes the submission paper and its detailed supplemental material in one PDF, following the organization used by the [HyperJoin full version](https://github.com/T-Lab/HyperJoin/tree/main/full_version).
-
-The current paper source is maintained separately. No PDF is posted here yet; the full version must be compiled and checked against the submission version before it is released. Until this repository is public and the PDF is present, the submission paper must not cite this directory as an available online full version.
+[`VLDB_27_MODA_Online_Full_Version.pdf`](VLDB_27_MODA_Online_Full_Version.pdf) is the online full version of "Discovering Functional Clusters in Relational Databases with Probabilistic Compatibility". It contains the submitted paper followed by the appendices referenced in the paper (description prompt, cluster score derivation, proofs, experimental details, and supplementary visual results).
