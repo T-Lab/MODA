@@ -2,7 +2,7 @@
 
 Shiyuan Liu, Jianwei Wang, Xuemin Lin, Lu Qin, Wenjie Zhang, Ying Zhang
 
-[Full paper](full_version/VLDB_27_MODA_Online_Full_Version.pdf) · [Quick start](#quick-start) · [Data](#data) · [Pipeline](#pipeline) · [Code](#code-navigation)
+[arXiv](https://arxiv.org/abs/2612.04857) · [Full version with appendices](full_version/VLDB_27_MODA_Online_Full_Version.pdf) · [Quick start](#quick-start) · [Data](#data) · [Pipeline](#pipeline) · [Code](#code-navigation)
 
 MODA partitions the tables of a relational schema into functional clusters and organizes the clusters into a tree of multi-granularity views.
 *Table-to-Cluster Formation* infers a default partition under a probabilistic compatibility model, in which latent contextual roles jointly explain within-cluster semantic variation and outgoing foreign-key references.
@@ -77,3 +77,14 @@ The module-two evaluation scripts expect the five Schuyler schemas with runs 1, 
 | [m2/eval_views.py](m2/eval_views.py), [m2/structure.py](m2/structure.py) | Functional-view evaluation and tree statistics |
 | [representation/](representation/) | Description generation, triplet fine-tuning, export of `inputs/` |
 | [full_version/](full_version/) | Online full version of the paper with appendices |
+
+## Citation
+
+```bibtex
+@article{liu2026moda,
+  title   = {Discovering Functional Clusters in Relational Databases with Probabilistic Compatibility},
+  author  = {Liu, Shiyuan and Wang, Jianwei and Lin, Xuemin and Qin, Lu and Zhang, Wenjie and Zhang, Ying},
+  journal = {arXiv preprint arXiv:2612.04857},
+  year    = {2026}
+}
+```
